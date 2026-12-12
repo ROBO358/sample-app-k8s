@@ -9,8 +9,9 @@ spec:
   strategy:
     type: RollingUpdate
     rollingUpdate:
-      maxUnavailable: 0
-      maxSurge: 1
+      # RWO Longhorn volume: a surge pod on another node cannot attach until the old pod is gone
+      maxUnavailable: 1
+      maxSurge: 0
   selector:
     matchLabels:
       app: sample-app
