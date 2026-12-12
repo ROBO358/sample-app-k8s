@@ -27,7 +27,7 @@ spec:
         # Touches a sentinel file in the persistent volume so the main container
         # can display last-modified time as proof of persistence across restarts.
         - name: pvc-init
-          image: busybox:1.38
+          image: busybox:1.38@sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4
           command:
             - sh
             - -c
@@ -88,7 +88,7 @@ spec:
               drop: [ALL]
 
         - name: nginx-exporter
-          image: nginx/nginx-prometheus-exporter:1.5.4
+          image: nginx/nginx-prometheus-exporter:1.5.4@sha256:a29a3292b9b539cdc21fae4d7d143fa337341e5891fd619c328086850b85cfbc
           args:
             - --nginx.scrape-uri=http://127.0.0.1:8080/stub_status
           ports:
