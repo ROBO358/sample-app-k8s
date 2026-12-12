@@ -1,4 +1,4 @@
-FROM nginxinc/nginx-unprivileged:1.29-alpine
+FROM nginxinc/nginx-unprivileged:1.30-alpine
 
 ARG BUILT_AT
 ENV BUILT_AT=${BUILT_AT:-unknown}
