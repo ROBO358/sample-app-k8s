@@ -20,7 +20,10 @@ spec:
       labels:
         app: sample-app
     spec:
+      automountServiceAccountToken: false
       securityContext:
+        seccompProfile:
+          type: RuntimeDefault
         fsGroup: 101
       initContainers:
         # Demonstrates init container + Longhorn PVC write pattern.
