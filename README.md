@@ -29,7 +29,7 @@ A simple nginx web page that:
 
 ```
 src/                        # Source code built into ghcr.io/robo358/sample-app-k8s
-├── Dockerfile              # FROM nginxinc/nginx-unprivileged:1.27-alpine
+├── Dockerfile              # FROM nginx/nginx-unprivileged
 ├── nginx.conf              # global nginx config (unprivileged temp paths)
 ├── default.conf            # server block (port 8080 + /stub_status)
 ├── docker-entrypoint.sh    # renders index.html from template at startup
