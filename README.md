@@ -16,7 +16,7 @@ A simple nginx web page that:
 
 | Pattern | Resource |
 |---|---|
-| Secret management | `ExternalSecret` → `sample-app-secret` |
+| Secret management | `ExternalSecret` → `sample-app-secret` (defined in homelab-gitops, `apps/sample-app/`) |
 | Persistent storage | `PersistentVolumeClaim` (Longhorn, 1Gi) |
 | TLS certificate | `Certificate` (cert-manager, Let's Encrypt) |
 | Multi-container pod | init (busybox PVC init) + main (nginx) + sidecar (exporter) |
@@ -37,7 +37,6 @@ src/                        # Source code built into ghcr.io/robo358/sample-app-
 
 manifests/                  # Kubernetes manifests (applied by Flux via homelab-gitops)
 ├── kustomization.yaml      # namespace + images: tag pin (updated by GHA bot commit)
-├── externalsecret.yaml
 ├── certificate.yaml
 ├── pvc.yaml
 ├── deployment.yaml

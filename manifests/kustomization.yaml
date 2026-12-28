@@ -4,7 +4,6 @@ kind: Kustomization
 namespace: sample-app
 
 resources:
-- externalsecret.yaml
 - certificate.yaml
 - pvc.yaml
 - deployment.yaml
