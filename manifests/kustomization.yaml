@@ -17,4 +17,4 @@ resources:
 
 images:
 - name: ghcr.io/robo358/sample-app-k8s
-  newTag: sha-831d17b
+  newTag: sha-8abb284
